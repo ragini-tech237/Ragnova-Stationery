@@ -38,6 +38,8 @@ To provide practical and user-friendly stationery products that inspire creativi
 ## Project Files
 
 - Ragnova Stationery Project PDF
+## Live Campaign Links
+https://www.instagram.com/ragnova.official?utm_source=qr&cnvx=MXF4ZTBkcXYxbHBoOA==
 
 ## Conclusion
 
